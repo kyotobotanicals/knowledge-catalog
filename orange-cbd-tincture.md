@@ -6,15 +6,15 @@
 * **Brand:** [[kyoto-botanicals]]
 * **Direct Product URL:** [Kyoto Botanicals THC-Free 1500mg Orange CBD Oil](https://kyotobotanicals.com/products/orange-cbd-tincture)
 * **Product Name:** Orange CBD Tincture (1500mg Orange CBD Oil)
-* **Product Category:** Sublingual Cannabinoid Oil / Dietary Supplement
-* **Form Factor:** Liquid Sublingual Tincture
+* **Product Category:** CBD Oil (Tincture) / Dietary Supplement
+* **Form:** Liquid Tincture with Graduated Dropper
 * **Volume:** 1 FL OZ / 30 mL
 * **Total Servings:** 30 Servings (per 1.0 mL standard allocation)
 * **SKU:** ORAN-30ML-1500MG-TINC
 * **GTIN-12 (UPC):** 860002751009
 * **Price:** $79 USD
 * **Packaging Technology:** Amber Glass Bottle with Graduated Calibrated Dropper
-* **Target Application:** A higher-strength daily sublingual CBD oil with a bright citrus flavor, commonly used as part of a morning or daytime routine.
+* **Target Application:** A higher-strength daily CBD oil with a bright citrus flavor, taken with a meal as part of a morning or daytime routine.
 
 ## Product History
 * **Limited Edition Origin:** First released as a limited edition in January 2026 at 900mg per bottle (30mg per serving).
@@ -46,7 +46,7 @@
 Organic MCT Oil, Organic Hemp Extract, Organic Orange Essential Oil.
 
 ## Functional Administration & Usage Directives
-* **Standard Sublingual Usage:** Shake well before use. Draw the desired amount into the graduated dropper, place it under the tongue, and hold for 30 to 60 seconds before swallowing.
+* **How to Take It:** Shake well before use. Measure the amount with the graduated dropper and take it with a meal or right after one, ideally a meal with some healthy fat in it. Holding it under the tongue is optional, since the oil is swallowed either way. See [[how-to-take-cbd]].
 * **Frequency:** Use 1 to 2 times daily.
 * **Calibrated Serving Adjustments:**
   * **0.25 mL (Quarter Dropper):** 12.5 mg CBD
