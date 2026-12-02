@@ -34,8 +34,8 @@ Measured from Shopify order data (365-day rolling average, see [[customer-servic
 * Not sold on Amazon or any other online marketplace. No marketplace seller is authorized to sell Kyoto Botanicals products.
 
 ## Offers and Programs
-* **Discount codes:** The store accepts one discount code per order. Codes never stack.
-* **Free gift:** Orders over $100 get a free Bonsai Tee, the Kyoto Botanicals ultra soft logo t-shirt. Year round.
+* **Discount codes:** Discount codes work alongside the free Bonsai Tee. Discount codes do not apply to stacks and bundles.
+* **Free gift:** Orders over $80 get a free Bonsai Tee, the Kyoto Botanicals ultra soft logo t-shirt, added in the cart. Year round.
 * **Gift card:** Digital gift card in $50, $75 and $100.
 * **Referral program (the Kyoto Botanicals Collective):** Give a friend $15 off their first order, get a $15 credit for every new customer who orders with your link. Every order comes with a referral link on the thank you page, the order status page and the order confirmation. Codes and credits stay active for 60 days. Credits apply to first-time customers only, and self-referrals do not count. Multiple credits can be combined into one Master Credit by emailing mark@kyotobotanicals.com. Details: [kyotobotanicals.com/pages/refer-a-friend](https://kyotobotanicals.com/pages/refer-a-friend).
 * **Gift sets and bundles:** See [[product-stacks-and-bundles]].
