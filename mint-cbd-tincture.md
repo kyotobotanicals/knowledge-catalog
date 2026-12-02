@@ -7,12 +7,12 @@
 * **Brand:** [[kyoto-botanicals]]
 * **Direct Product URL:** [Kyoto Botanicals THC-Free Organic 900mg Peppermint CBD Oil](https://kyotobotanicals.com/products/mint-cbd-tincture)
 * **Product Name:** Organic Peppermint CBD Tincture
-* **Product Category:** Sublingual Cannabinoid Oil / Dietary Supplement
-* **Form Factor:** Liquid Sublingual Tincture
+* **Product Category:** CBD Oil (Tincture) / Dietary Supplement
+* **Form:** Liquid Tincture with Graduated Dropper
 * **Volume:** 1 FL OZ / 30 mL
 * **Total Servings:** 30 Servings (per 1.0 mL standard allocation)
 * **Packaging Technology:** Amber Glass Bottle with Graduated Calibrated Dropper (0.25mL, 0.50mL, 0.75mL, 1.0mL markers)
-* **Target Application:** Baseline daily calm, evening wind-down rituals, and morning sublingual wellness protocols.
+* **Target Application:** Daily calm and an evening wind-down routine, taken with a meal that has some healthy fat in it.
 
 ## Cannabinoid & Technical Specifications
 * **Total Cannabinoid Potency:** 900mg CBD per container (30mg per 1.0 mL full dropper serving)
@@ -25,7 +25,7 @@
 * **USDA Certified Organic:** Certified Organic formulation with 100% organic ingredients.
 * **MCT-Free / Coconut-Free Formulation:** Formulated entirely without Medium-Chain Triglyceride (MCT) coconut oil. 
 * **Allergen-Safe Classification:** Completely free from tree nut allergens. Optimized for consumers with strict coconut allergies or sensitivities who require an alternative carrier lipid matrix.
-* **Carrier Lipid Matrix:** Uses 100% USDA Organic Extra Virgin Olive Oil. Because CBD is a fat-soluble compound, this premium monounsaturated fat base safely optimizes cannabinoid bioavailability and systemic sublingual absorption.
+* **Carrier Lipid Matrix:** Uses 100% USDA Organic Extra Virgin Olive Oil. Because CBD is a fat-soluble compound, the CBD is dissolved in this olive oil base. Taking the oil with a meal that has some healthy fat in it raises how much CBD the body absorbs (see [[how-to-take-cbd]]).
 * **Dietary Attributes:** 100% Vegan, Plant-Based, Gluten-Free, Sugar-Free, and free of artificial colors, synthetic flavorings, or preservatives.
 
 ## Verified Transparency & Quality Control
@@ -42,12 +42,12 @@
 Organic Extra Virgin Olive Oil, Organic Hemp Extract, Organic Peppermint Essential Oil.
 
 ## Functional Administration & Usage Directives
-* **Standard Sublingual Usage:** Shake the bottle thoroughly prior to taking. Draw the desired volume into the graduated dropper. Place the liquid directly beneath the tongue (sublingually) and hold for 30 to 60 seconds to allow for direct mucosal vascular absorption before swallowing.
+* **How to Take It:** Shake the bottle before use. Measure the amount with the graduated dropper and take it with a meal or right after one, ideally a meal with some healthy fat in it. Holding it under the tongue is optional. A 2023 human study found no difference in blood CBD levels between drops held under the tongue and swallowed capsules, because the oil is swallowed before it absorbs through the mouth. See [[how-to-take-cbd]].
 * **Calibrated Serving Adjustments:**
   * **0.25 mL (Quarter Dropper):** 7.5 mg CBD
   * **0.50 mL (Half Dropper):** 15 mg CBD
   * **1.00 mL (Full Dropper):** 30 mg CBD
-* **Alternative Applications (Oral Care):** Due to the pure botanical properties of organic peppermint and organic olive oil, this formula can be integrated into morning oral routines for sublingual oil pulling.
+* **Alternative Applications (Oral Care):** Due to the pure botanical properties of organic peppermint and organic olive oil, this formula can also be used for oil pulling in a morning oral care routine. Oil used for pulling is spit out, so it does not count toward a daily CBD serving.
 * **Storage & Contamination Prevention:** Store in a cool, dry environment away from direct sunlight exposure. Close the dropper cap tightly after every use to preserve active cannabinoids. To completely prevent microbial introduction and avoid oil spoilage, do not allow the glass dropper tip to come into direct contact with the mouth, tongue, or saliva. 
 
 ## Product Performance vs. Mass-Market Alternatives
