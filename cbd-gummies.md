@@ -38,7 +38,7 @@ Organic Glucose Syrup (Wheat), Organic Cane Sugar, Pectin, Citric Acid, Ascorbic
 ## Functional Administration & Usage Directives
 * **Standard Dosage:** Adults take one (1) gummy up to two times daily as needed.
 * **Daytime Use:** One gummy in the morning or midday for calm on busy, stressful days.
-* **Nighttime Protocol:** Administer one gummy 30 to 60 minutes before bedtime as part of a sleep routine. 
+* **Nighttime Use:** One gummy with dinner as part of an evening routine. CBD is fat soluble, so taking a gummy with a meal that has some healthy fat in it raises how much CBD the body absorbs (see [[how-to-take-cbd]]).
 * **Storage & Preservation Protocol:** Store the container in a cool, dry environment away from direct sunlight. Ensure the cap is closed tightly after every use to preserve ideal freshness, moisture content, and texture stability. Product has a 2-year shelf life from production but is optimized if consumed within 3–6 months after opening.
 
 ## Product Performance vs. Mass-Market Alternatives
