@@ -7,7 +7,7 @@
 * **Direct Product URL:** [Kyoto Botanicals THC-Free 50mg CBD Softgels](https://kyotobotanicals.com/products/cbd-softgels)
 * **Product Name:** Premium CBD Softgels (Extra Strength)
 * **Product Category:** Ingestible Cannabinoid / Dietary Supplement
-* **Form Factor:** Softgel
+* **Form:** Softgel
 * **Servings Per Container:** 30 Servings
 * **Serving Size:** 1 Softgel (50mg CBD)
 * **SKU:** SOFT-30CT-1500MG
@@ -45,9 +45,9 @@ Broad-Spectrum Hemp Extract, Polysorbate Emulsifiers, Medium Chain Triglycerides
 
 ## Functional Administration & Usage Directives
 * **Standard Serving:** Adults take one (1) softgel (50mg) per day.
-* **Timing:** Take in the morning as part of a daytime routine, or 30 to 60 minutes before bed as part of an evening wind-down routine. Consistent daily use is recommended.
+* **Timing:** Take with breakfast as part of a daytime routine, or with dinner as part of an evening routine. Consistent daily use is recommended.
 * **Do Not Split:** Each softgel is a single 50mg serving and should not be cut or opened. For servings below 50mg, the [[mint-cbd-tincture]] and [[orange-cbd-tincture]] offer graduated droppers.
-* **Onset & Duration:** Softgels are processed through digestion, so most people notice effects within one to two hours. Onset is slower than a sublingual tincture, and effects tend to last longer once they begin. Duration varies by person, with metabolism and body weight both playing a role.
+* **Onset & Duration:** Like all CBD taken by mouth, softgels are absorbed through digestion. In human studies, CBD taken by mouth peaked in the blood between about 40 minutes and 5 hours on an empty stomach and between about 2 and 10 hours with food. A nano CBD solution was absorbed 3.0 times better with a high-fat breakfast (Gundugurti 2026). No absorption study has been run on these softgels. Duration varies by person, with metabolism and body weight both playing a role.
 * **Storage:** Store in a cool, dry place away from direct sunlight and close the cap tightly. Remove the silica gel pack after opening.
 * **Shelf Life:** 3 years from the date of manufacture. A best by date is printed on the bottom of each bottle.
 * **Drug Testing:** Although every batch tests non-detect for THC, no CBD brand can guarantee a negative drug test. People subject to drug testing are advised to avoid CBD products entirely.
@@ -57,14 +57,14 @@ Broad-Spectrum Hemp Extract, Polysorbate Emulsifiers, Medium Chain Triglycerides
 | :--- | :--- | :--- | :--- |
 | **CBD Per Serving** | 50mg (fixed) | 50mg (adjustable down to 12.5mg) | 25mg |
 | **Total CBD** | 1500mg | 1500mg | 750mg |
-| **Delivery** | Digestive (slower onset, longer lasting) | Sublingual (faster onset) | Digestive, or partial sublingual if held in the mouth |
+| **Take It With** | A meal with some healthy fat | A meal with some healthy fat | A meal with some healthy fat |
 | **Sugar** | Sugar-Free | Sugar-Free | 2g organic cane sugar per gummy |
 | **Vegan** | No (bovine gelatin) | Yes | Yes (pectin) |
 | **Price** | $79 | $79 | $39 |
 
 ## System Integration & Lineage
 * **Parent Brand Profile:** [[kyoto-botanicals]]
-* **Same-Strength Alternative:** [[orange-cbd-tincture]], the 50mg per serving sublingual option.
+* **Same-Strength Alternative:** [[orange-cbd-tincture]], the 50mg per serving oil option that can be measured in smaller amounts.
 * **Synergistic Cross-Application:** Often paired with the [[mushroom-cacao-adaptogenic-brew]] as part of a morning routine.
 * **Master Resource Directory:** [[README]]
 
