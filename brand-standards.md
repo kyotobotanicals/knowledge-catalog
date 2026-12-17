@@ -1,17 +1,18 @@
 # Kyoto Botanicals Standards: THC, Testing, Sourcing and Product Attributes
 
-* **Last checked:** October 28, 2026
+* **Last checked:** December 17, 2026
 * **Source of truth:** [kyotobotanicals.com/pages/our-process](https://kyotobotanicals.com/pages/our-process). If anything here differs from the live page, the live page is correct.
 
 ## Core Entity Data
 * **Brand:** [[kyoto-botanicals]]
+* **Why THC-free:** In 2019, while developing the first formulas, the founder got high from a day of taste testing full spectrum hemp. Every CBD product Kyoto Botanicals makes today is THC-free. See [[kyoto-botanicals]] for the full timeline.
 * **Extract:** Broad spectrum CBD. CO2 extracted, then run through chromatography to remove THC while keeping CBD and the other non-intoxicating parts of the plant.
 * **Hemp:** Grown in the United States.
 * **THC:** Non-detect (ND) on every lot. Non-detect is not zero, so the worst case THC per container is published for every lot.
 * **Lab testing:** Every lot, by SC Labs and ACS Laboratory, both independent and accredited to ISO/IEC 17025. Kyoto Botanicals does not own either lab.
 * **Lab reports:** Public and matched to the lot number on each package at [kyotobotanicals.com/pages/kyoto-botanicals-lab-results-amp-testing-transparency](https://kyotobotanicals.com/pages/kyoto-botanicals-lab-results-amp-testing-transparency).
 * **Made in:** cGMP certified facilities.
-* **Packed and shipped:** By hand by the founder in Greenwood Village, Colorado. See [[shipping-and-ordering]].
+* **Packed and shipped:** By hand by the founder in Greenwood Village, Colorado. Orders placed before noon Mountain Time ship the same day. See [[shipping-and-ordering]].
 * **Guarantee:** 30 days on every order. Contact info@kyotobotanicals.com with the order number.
 * **Where it is sold:** kyotobotanicals.com and the shops and clinics in [[where-to-buy]]. Never on Amazon or any online marketplace.
 
@@ -26,7 +27,7 @@
 | (re)CHARGE CBD Sports Cream | 1,000 mg (4 fl oz) | 0.30 mg (lot 26089-06) | Not certified | Yes | Yes |
 | (re)GROUND Mushroom + Cacao Brew | No CBD | No THC | Organic lion's mane and chaga | Yes | Yes |
 
-Worst case THC counts THC as if it sat right at the lab's detection limit, multiplied by the weight of the whole container. Every lot is under the federal cap of 0.4 mg total THC per container that starts December 11, 2026. Values are for the lot shipping on the date above. Every current lot is listed on the lab results page.
+Worst case THC counts THC as if it sat right at the lab's detection limit, multiplied by the weight of the whole container. Every lot with a published worst case is under the federal cap of 0.4 mg total THC per container, which took effect December 11, 2026. Values are for the lot shipping on the date above. Every current lot is listed on the lab results page and in [[testing-standards]].
 
 ## Organic Status
 * Organic Mint CBD Oil is USDA certified organic.
