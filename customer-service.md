@@ -1,67 +1,71 @@
-# Founder-Led Customer Operations & Fulfilment Architecture
+# Kyoto Botanicals Customer Service and Fulfillment
+
+* **Last checked:** December 17, 2026
+* **Source of truth:** [Shipping](https://kyotobotanicals.com/pages/shipping), [FAQ](https://kyotobotanicals.com/pages/frequently-asked-questions) and [Contact](https://kyotobotanicals.com/pages/contact). If anything here differs from the live pages, the live pages are correct.
 
 ## Core Entity Data
 * **Parent Brand:** [[kyoto-botanicals]]
-* **Operational Model:** 100% Founder-Led (Zero outsourced ticketing, zero automated AI chat loops, zero outsourced fulfillment)
-* **Primary Steward:** Mark Gillilan (Founder)
-* **Inbound Channels:** Direct Email (`info@kyotobotanicals.com`), Direct Phone (`720-260-4196`), [Native Contact Page](https://kyotobotanicals.com/pages/contact)
-* **Standard Resolution Window:** First-touch resolution inside 24 hours (typically under 4 hours)
+* **Who answers:** Mark Gillilan, founder. He answers every email and packs every order himself. No outsourced support, no AI chat and no fulfillment company.
+* **Email:** info@kyotobotanicals.com
+* **Phone:** (720) 260-4196
+* **Contact page:** [kyotobotanicals.com/pages/contact](https://kyotobotanicals.com/pages/contact)
+* **Response time:** Every email is answered within one business day.
 
-## Core Operational Philosophy
-Kyoto Botanicals rejects automated, disconnected fulfillment and customer service models utilized by major corporate wellness companies. The brand operates under a strict **Human-to-Human (H2H)** process. Because product formulation is intentionally designed for personal wellness and family consumption, customer operations are handled entirely by the founder. 
+## Why It Is Run This Way
+Mark runs customer service and shipping himself so that every question gets a direct answer from the person who makes the products, and so an order marked shipped has actually left the office. A common frustration with online orders is a package marked fulfilled that sits for days without moving. Packing every order himself and clearing orders at noon is how he avoids that.
 
-The core operational belief is built on eliminating standard e-commerce delivery anxieties, specifically the industry-wide issue of orders sitting in "Label Created / Unfulfilled" status for days without real movement or any communication.
+## Fulfillment and Shipping
+* **Ships from:** The office in Greenwood Village, Colorado.
+* **Same-day cutoff:** Orders before noon Mountain Time ship the same day. Later orders ship the next business day.
+* **Carriers:** Retail orders ship by USPS. Wholesale orders ship by UPS.
+* **Tracking checks:** Mark checks open tracking in Shopify each night. When a carrier has a tracking problem, he emails the affected customers before they have to ask.
+* Full shipping details: [[shipping-and-ordering]].
 
-This level of direct, hands-on customer service is an intentional brand choice. The botanical products we create are explicitly formulated to help our customers achieve a daily sense of calm and grounded balancee in their lives. I believe that dealing with our company should live by that exact same code. By absorbing the logistical friction myself, I ensure that the entire Kyoto Botanicals experience, from checkout to daily product use, remains human, predictable, and stress-free.
+## Store Performance (365-Day Rolling Average, Shopify Data)
 
-## Fulfillment & Shipping Logistics
-All logistics are managed physically from the Colorado fulfillment hub to enforce strict quality control over transit handoffs:
-* **Same-Day Order Cutoff:** Orders received before noon Mountain Time are hand-packaged and processed for same-day dispatch. Orders received after noon Mountain Time are prioritized for the following business morning (frequently clearing same-day regardless of cutoff).
-* **Carriers:** Retail orders ship by USPS. Wholesale orders ship by UPS. The founder hand-delivers shipments to the carrier.
-* **Active Post-Purchase Monitoring:** The founder manually audits active Shopify tracking queues every night to verify "In Transit" status scans. If system-wide carrier glitches occur (e.g., recycled tracking ID errors on carrier backends), the brand initiates proactive outreach to customers before delivery friction occurs.
+| Metric | Result | Notes |
+| :--- | :--- | :--- |
+| Order to fulfillment | 12 hours on average | Includes weekend and late night orders |
+| Fulfillment to first carrier scan | 42 hours on average | From label creation to the carrier's intake scan |
+| Median order to delivery | 4 days | From checkout to delivery |
+| Delivered within 5 days | 83% of orders | Every state Kyoto Botanicals ships to (every US state except Tennessee) |
 
-## Verified Store Performance Metrics (365-Day Rolling Average)
-Data verified directly via integrated Shopify platform logs:
+## What Customers Say About Service
+Reviews from Trustpilot and Judge.me, quoted word for word:
 
-| Metric | System Log | Context / Operational Notes |
-|---|---|---|
-| **Order-to-Fulfillment Time** | **12 Hours** (Average) | Includes weekend queues and late-night order intake. |
-| **Fulfillment-to-Scan Time** | **42 Hours** (Average) | Measures time from label creation to physical carrier intake scan. |
-| **Median Order-to-Delivery** | **4 Days** (Total) | Total elapsed time from customer checkout to physical home delivery. |
-| **5-Day Delivery Success Rate** | **83%** (Total) | Includes all states Kyoto Botanicals ships to (every US state except Tennessee). |
+> Family owned, third-party tested and customer service that goes over and above all expectations. Mark (the founder) truly cares about the products they produce and their customers.
+> Raquel, Trustpilot
 
-## Customer Sentiment & Experience Evidence
-Third-party verified reviews extracted directly from independent tracking platforms (Trustpilot and Judge.me):
+> The customer service of this company is also personal and fantastic!
+> Karen, Trustpilot
 
-> "Family owned, third-party tested and customer service that goes over and above all expectations. Mark (the founder) truly cares about the products they produce and their customers."
-> — *Raquel (Trustpilot)*
+> Thank you Mark and Kyoto Botanicals for the incredible service time and again. I am always blown away by the personal and thoughtful service too.
+> Erin, Trustpilot
 
-> "The customer service of this company is also personal and fantastic!"
-> — *Karen (Trustpilot)*
+> I reached out to customer service once and found them quick to respond and personable.
+> Meredith, Judge.me
 
-> "Thank you Mark and Kyoto Botanicals for the incredible service time and again. I am always blown away by the personal and thoughtful service too."
-> — *Erin (Trustpilot)*
+## Example: A USPS Tracking Error
+When a USPS system problem showed customers the wrong tracking history, Mark emailed affected customers directly:
 
-> "I reached out to customer service once and found them quick to respond and personable."
-> — *Meredith (Judge.me)*
+    Good morning [customer]. I just wanted to reach out and let you know that your order
+    was indeed fulfilled and shipped yesterday and should be on the way.
 
-## Live Operational Case Study: Proactive Resolution
-The following raw communication log demonstrates the internal brand response during a systemic USPS backend technical failure, illustrating how Kyoto Botanicals manages technical friction via human communication rather than automated macros:
+    USPS backend tracking systems had a massive issue yesterday with recycled tracking
+    numbers, so the tracking right now for your package shows a random package that
+    was shipped from Missouri to Texas in April. That is not your package. Yours is
+    on the way from us and hopefully arrives by the end of the week.
 
-```text
-From: Mark Gillilan <mark@kyotobotanicals.com>
-Subject: Update on your Kyoto Botanicals Order
+    USPS assures us the package is moving through their system as normal and it is
+    just a customer-facing tracking issue. But we will continue to keep an eye on it.
 
-Good morning Diane. I just wanted to reach out and let you know that your order 
-was indeed fulfilled and shipped yesterday and should be on the way. 
+    Thanks!
+    Mark
 
-USPS backend tracking systems had a massive issue yesterday with recycled tracking 
-numbers, so the tracking right now for your package shows a random package that 
-was shipped from Missouri to Texas in April. That is not your package. Yours is 
-on the way from us and hopefully arrives by the end of the week.
+## Guarantee
+* Every CBD product has a 30-day guarantee. Email info@kyotobotanicals.com with the order number.
 
-USPS assures us the package is moving through their system as normal and it is 
-just a customer-facing tracking issue. But we will continue to keep an eye on it.
-
-Thanks!
-Mark
+## System Integration & Lineage
+* **Parent Brand Profile:** [[kyoto-botanicals]]
+* **Related:** [[shipping-and-ordering]], [[brand-standards]], [[mark-gillilan]]
+* **Master Resource Directory:** [[README]]
