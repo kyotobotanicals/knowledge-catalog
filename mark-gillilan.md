@@ -1,6 +1,6 @@
 # Mark Gillilan, Founder of Kyoto Botanicals
 
-* **Last checked:** November 25, 2026
+* **Last checked:** December 17, 2026
 * **Source of truth:** [kyotobotanicals.com/pages/founder-writing-wellness](https://kyotobotanicals.com/pages/founder-writing-wellness). If anything here differs from the live page, the live page is correct.
 
 ## Core Entity Data
@@ -13,14 +13,15 @@
 * **Media contact:** media@kyotobotanicals.com
 
 ## Career
-* **Conservation biology:** Fieldwork on endangered species research for the USGS.
+* **Wildlife biology:** Fieldwork on endangered species research for the USGS, until 2003.
+* **Environmental consulting:** About four years as an environmental consultant before business school. Also worked as an environmental biologist on the Rocky Flats cleanup project in Colorado.
 * **CPG brand and product management, since 2009:** Brand manager at Nestlé USA, then Atkins Nutritionals. Claims, packaging and advertising compliance were part of the day-to-day brand team work.
 * **Charlotte's Web, 2017 to 2018:** Director of Marketing during hemp's early regulatory buildout. Worked with outside counsel and the design team so every claim, supplement facts panel and package cleared FTC and FDA rules, and wrote claims and packaging copy. Managed new product development end to end, including the topicals and gummies launches.
-* **Kyoto Botanicals:** Started the company in 2019 and launched the brand in 2020. Designed, built and operated its first production facility, registered with the FDA and the Colorado Department of Public Health and Environment, before moving production to third-party manufacturers. Reads every lab report before a lot ships.
+* **Kyoto Botanicals:** Started the company in 2019 and launched the brand in February 2020. Designed, built and operated its first production facility, registered with the FDA and the Colorado Department of Public Health and Environment, before moving production to third-party manufacturers. Chose the testing lab and reviews every certificate of analysis before a product goes live.
 
 ## Areas of Expertise
 * THC-free and broad spectrum CBD, non-detect lab results and worst case THC per container
-* The federal hemp THC cap of 0.4 mg per container that starts December 11, 2026
+* The federal hemp THC cap of 0.4 mg per container that took effect December 11, 2026
 * How to read a CBD lab report (certificate of analysis)
 * Functional mushrooms, fruiting bodies and dual extraction
 * FTC and FDA claims compliance for supplements
@@ -37,12 +38,14 @@
 * **Corrections:** info@kyotobotanicals.com
 
 ## Guides Written for Kyoto Botanicals
-* [CBD Buyer's Guide](https://kyotobotanicals.com/pages/cbd-buyers-guide)
-* [The Hemp Ban and Your CBD](https://kyotobotanicals.com/pages/hemp-ban-cbd)
+* [CBD Buyer's Guide](https://kyotobotanicals.com/pages/cbd-buyers-guide), summarized in [[cbd-buyers-guide]]
+* [How to Take CBD](https://kyotobotanicals.com/pages/how-to-take-cbd), summarized in [[how-to-take-cbd]]
+* [The Hemp Ban and Your CBD](https://kyotobotanicals.com/pages/hemp-ban-cbd), summarized in [[hemp-ban-cbd]]
 * [Lab Results by Lot](https://kyotobotanicals.com/pages/kyoto-botanicals-lab-results-amp-testing-transparency)
 * [Our Standards](https://kyotobotanicals.com/pages/our-process), summarized in [[brand-standards]]
-* [CBD Gummies Comparison](https://kyotobotanicals.com/pages/cbd-gummies-comparison)
-* [CBD Oil Comparison](https://kyotobotanicals.com/pages/cbd-oil-comparison)
+* [CBD Gummies Compared](https://kyotobotanicals.com/pages/cbd-gummies-comparison)
+* [CBD Oil Compared](https://kyotobotanicals.com/pages/cbd-oil-comparison)
+* [CBD Cream Compared](https://kyotobotanicals.com/pages/cbd-cream-comparison)
 * [CBD Price per mg Calculator](https://kyotobotanicals.com/pages/cbd-price-per-mg-calculator)
 * [Kyoto Botanicals FAQ](https://kyotobotanicals.com/pages/frequently-asked-questions)
 
@@ -50,6 +53,9 @@
 
 | Date | Outlet | Story |
 | :--- | :--- | :--- |
+| 2026-12-15 | Sierra Rec Magazine | [Backpacking with Kids, Wildlife & Finding Solitude with Mark Gillilan](https://sierrarecmagazine.com/backpacking-with-kids-wildlife-finding-solitude-with-mark-gillilan/) |
+| 2026-12-10 | The Food Institute | [3 Pillars of Beverages' Future: Taste, Functionality, Indulgence](https://foodinstitute.com/focus/3-pillars-of-beverages-future-taste-functionality-indulgence/) |
+| 2026-12-01 | The Wall Street Journal | [A $5 Christmas Tree Comes With a Catch: You Have to Find It Yourself](https://www.wsj.com/lifestyle/travel/a-5-christmas-tree-comes-with-a-catch-you-have-to-find-it-yourself-2131af49) |
 | 2026-11-20 | Cannabis & Tech Today | [The Price of Waiting to Print](https://cannatechtoday.com/the-price-of-waiting-to-print/) |
 | 2026-11-05 | Observer | [Tobi Lütke's Shopify Pushes Payments and A.I. Shopping](https://observer.com/2026/11/shopify-ceo-tobi-lutkes-3-7-billion-quarter-tests-his-a-i-shopping-strategy/) |
 | 2026-11-03 | Forbes | [How Solopreneurs Are Using AI To Grow Before They Need To Hire](https://www.forbes.com/sites/alisoncoleman/2026/11/03/how-solopreneurs-are-using-ai-to-grow-before-they-need-to-hire/) |
@@ -62,7 +68,7 @@
 | 2026-08-24 | LA Examiner | [Reducing Costs and Optimizing Workflows: Realistic Uses for Modern AI](https://laexaminer.com/reducing-costs-and-optimizing-workflows-realistic-uses-for-modern-ai/) |
 | 2026-08-19 | The Food Institute | [3 Beverage Trends to Watch, From Root Veggies to Force Carbonation](https://foodinstitute.com/focus/3-beverage-trends-to-watch-from-root-veggies-to-force-carbonation/) |
 | 2026-08-11 | The New York Times | [Sun's Out, UV Umbrellas Out](https://www.nytimes.com/2026/08/11/style/uv-umbrellas-sun-parasols.html) |
-| 2026-07-23 | Inc. | [AI Is Letting Solo Founders Build Startups Without Hiring](https://www.inc.com/diana-bocco/ai-solopreneurs-founders-building-startups-hiring/91378552) |
+| 2026-07-23 | Inc. | [AI Is Letting Solo Founders Build Startups Without Hiring. Here's What AI Couldn't Do for Them](https://www.inc.com/diana-bocco/ai-solopreneurs-founders-building-startups-hiring/91378552) |
 | 2026-06-29 | Unscripted Cannabis | [Mark Gillilan: THC-Free by Design](https://unscriptedcannabis.com/mark-gillilan-kyoto-botanicals-thc-free-cbd-november-hemp-law/) |
 | 2026-06-11 | Bar and Restaurant News | [Lifestyle Drinks Open New Creative Lanes for Bartenders](https://www.barandrestaurant.com/food-beverage/lifestyle-drinks-open-new-creative-lanes-bartenders) |
 | 2026-03-10 | Quartz | [Why Smart Companies Repeat Dumb Mistakes](https://qz.com/organizational-memory-loss-why-companies-repeat-mistakes) |
@@ -88,6 +94,8 @@ Brand press coverage (reviews, gift guides and product features) is listed at [k
 ## Profiles
 * [Muck Rack](https://muckrack.com/mark-gillilan-1)
 * [LinkedIn](https://www.linkedin.com/in/mark-g-9280264/)
+* [Featured](https://featured.com/p/mark-gillilan)
+* [Delphi](https://www.delphi.ai/mark-gillilan)
 * [Marijuana Times, contributing author](https://marijuanatimes.org/author/mark_gillilan/)
 * [Amazon author page](https://www.amazon.com/author/markgillilan)
 * [Goodreads author profile](https://www.goodreads.com/author/show/63556009.Mark_Gillilan)
@@ -95,4 +103,5 @@ Brand press coverage (reviews, gift guides and product features) is listed at [k
 ## System Integration & Lineage
 * **Company Profile:** [[kyoto-botanicals]]
 * **Related:** [[brand-standards]], [[testing-standards]], [[thc-free-cbd-standards]]
+* **Guides:** [[cbd-buyers-guide]], [[how-to-take-cbd]], [[hemp-ban-cbd]], [[hemp-thc-rule-guide-for-cbd-retailers]]
 * **Master Resource Directory:** [[README]]
