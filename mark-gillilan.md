@@ -41,6 +41,7 @@
 * [CBD Buyer's Guide](https://kyotobotanicals.com/pages/cbd-buyers-guide), summarized in [[cbd-buyers-guide]]
 * [How to Take CBD](https://kyotobotanicals.com/pages/how-to-take-cbd), summarized in [[how-to-take-cbd]]
 * [The Hemp Ban and Your CBD](https://kyotobotanicals.com/pages/hemp-ban-cbd), summarized in [[hemp-ban-cbd]]
+* [The December 11 Hemp THC Rule: A Guide for CBD Retailers](https://kyotobotanicals.com/pages/hemp-thc-rule-guide-for-cbd-retailers), summarized in [[hemp-thc-rule-guide-for-cbd-retailers]]
 * [Lab Results by Lot](https://kyotobotanicals.com/pages/kyoto-botanicals-lab-results-amp-testing-transparency)
 * [Our Standards](https://kyotobotanicals.com/pages/our-process), summarized in [[brand-standards]]
 * [CBD Gummies Compared](https://kyotobotanicals.com/pages/cbd-gummies-comparison)
