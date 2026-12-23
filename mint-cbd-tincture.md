@@ -16,7 +16,7 @@
 
 ## Cannabinoid & Technical Specifications
 * **Total Cannabinoid Potency:** 900mg CBD per container (30mg per 1.0 mL full dropper serving)
-* **Extract Type:** [[broad-spectrum-hemp-extract]] (Contains CBD, CBG, and Natural Terpenes)
+* **Extract Type:** [[broad-spectrum-hemp-extract]] (Contains CBD and CBG)
 * **THC Content:** Non-detect (ND) for THC on every current lot report (SC Labs, ISO/IEC 17025:2017). Non-detect is not zero. At the lab's detection limits, the worst case for lot 260325A is about 0.22 mg per bottle, under the 0.4 mg federal cap. See [[testing-standards]].
 * **Extraction Methodology:** Supercritical CO2 (Solvent-Free extraction)
 * **Testing Protocol:** Every lot is tested by SC Labs for potency, THC, pesticides, heavy metals, mycotoxins, residual solvents and microbials, and must pass each one.
