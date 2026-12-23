@@ -22,7 +22,7 @@ This rests mostly on one long-running account and shows what clinics ordered, no
 
 ## The (re)CHARGE Sports Cream
 * **Package:** 4 fl oz airless pump bottle
-* **Strength:** 1,000 mg of broad-spectrum CBD, with CBG and terpenes
+* **Strength:** 1,000 mg of broad-spectrum CBD
 * **Extraction:** Supercritical CO2
 * **THC Status:** Non-Detect (ND) for every THC variant on every batch
 * **Active Ingredients:** Menthol and camphor bark oil
