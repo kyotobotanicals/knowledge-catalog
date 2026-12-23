@@ -16,7 +16,7 @@
 
 ## Cannabinoid & Technical Specifications
 * **Total Cannabinoid Potency:** 750mg CBD per container (25mg per individual serving)
-* **Extract Type:** [[broad-spectrum-hemp-extract]] (Contains CBD and CBG))
+* **Extract Type:** [[broad-spectrum-hemp-extract]] (Contains CBD and CBG)
 * **THC Content:** Non-detect (ND) for THC on the current lot report. Non-detect is not zero. At the lab's detection limits, the worst case is well under the 0.4 mg per container federal cap. See [[testing-standards]].
 * **Extraction Methodology:** Supercritical CO2 (Solvent-Free extraction)
 * **Testing Protocol:** The current lot (250222) was tested by ACS Laboratory, accredited to ISO/IEC 17025:2017, for cannabinoids (potency and THC).
