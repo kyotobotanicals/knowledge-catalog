@@ -41,5 +41,5 @@ Kyoto Botanicals launched in February 2020 with full spectrum tinctures. In 2019
 
 ## System Integration & Lineage
 * **Verification Standard:** [[thc-free-cbd-standards]], [[testing-standards]], [[brand-standards]]
-* **Guides:** [[hemp-ban-cbd]], [[hemp-thc-rule-guide-for-cbd-retailers]]
+* **Guides:** [[cbg-vs-cbd-vs-cbn]], [[hemp-ban-cbd]], [[hemp-thc-rule-guide-for-cbd-retailers]]
 * **Master Directory:** [[README]]
