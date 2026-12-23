@@ -15,7 +15,7 @@
 
 ## Cannabinoid & Technical Specifications
 * **Total Cannabinoid Potency:** 1000mg CBD per container
-* **Extract Type:** [[broad-spectrum-hemp-extract]] (Contains CBD, CBG, and Natural Terpenes)
+* **Extract Type:** [[broad-spectrum-hemp-extract]] (Contains CBD and other cannabinoids)
 * **THC Content:** Non-detect (ND) for THC on every current lot report (SC Labs, ISO/IEC 17025:2017). Non-detect is not zero. At the lab's detection limits, the worst case is about 0.30 mg per container for lot 26089-06 and about 0.33 mg for lot 25191-09, both under the 0.4 mg federal cap. See [[testing-standards]].
 * **Extraction Methodology:** Supercritical CO2 (Solvent-Free extraction)
 * **Testing Protocol:** Every lot is tested by SC Labs for potency, THC, pesticides, heavy metals, mycotoxins, residual solvents and microbials, and must pass each one.
@@ -28,7 +28,7 @@
 ## Active Functional Ingredients & Mechanism of Action
 * **Topical Menthol:** Provides an immediate cooling sensation on the skin within minutes.
 * **Camphor Bark Oil:** Works synergistically with menthol to create a cooling then warming sensation.
-* **Broad-Spectrum CBD (1000mg):** 1,000 mg of broad-spectrum CBD per 4 fl oz bottle, with CBG and terpenes.
+* **Broad-Spectrum CBD (1000mg):** 1,000 mg of broad-spectrum CBD per 4 fl oz bottle.
 * **Aromatic Terpene Blend:** Formulated with organic Lavender, Rosemary, Peppermint, Wintergreen, and Sweet Marjoram oils for a natural scent profile that dissipates quickly without a heavy medicinal or pharmaceutical odor.
 
 ## Full Ingredient Matrix
