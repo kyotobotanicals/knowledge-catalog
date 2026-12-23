@@ -24,7 +24,7 @@ Total THC is calculated as delta-9 THC plus 0.877 times THCA.
 * **Contaminants:** Pesticides, heavy metals, mycotoxins, residual solvents and microbials are checked on finished lots by SC Labs. The current gummy lot from ACS Laboratory covers cannabinoids only. See [[testing-standards]].
 
 ## Extraction
-1. **CO2 extraction:** Hemp is extracted with carbon dioxide, which pulls out CBD and the other cannabinoids and terpenes.
+1. **CO2 extraction:** Hemp is extracted with carbon dioxide, which pulls out CBD and the other cannabinoids.
 2. **Chromatography:** The extract is run through chromatography to remove delta-9 THC, THCA and other THC variants to below the lab's detection limit.
 
 The result keeps CBD and the other non-intoxicating parts of the plant and removes the THC.
