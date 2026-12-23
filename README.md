@@ -45,6 +45,7 @@ This repository holds plain facts about Kyoto Botanicals, its products, standard
 - [[hemp-ban-cbd]]: Consumer guide to the federal hemp rule that took effect December 11, 2026: what changed, why most full spectrum CBD is over the 0.4 mg cap, how to check a product, and worst case THC for every Kyoto Botanicals product.
 - [[cbd-buyers-guide]]: How to choose CBD, a checklist for any product, side by side comparisons of 8 gummies, 10 oils and 9 creams by price per mg and THC, and the price per mg calculator.
 - [[how-to-take-cbd]]: How to take CBD for the best absorption: seven human studies on CBD with food (2.2 to 9.7 times more absorbed), what to eat with it, under the tongue versus swallowing, timing, daily use, and how to take each Kyoto Botanicals product.
+- [[cbg-vs-cbd-vs-cbn]]: What CBG, CBN and CBC are and how each differs from CBD, with minor cannabinoids per 100 mg of CBD from 39 lab reports across seven brands, the doses used in five human studies of CBG and CBN, and how the hemp plant makes each one.
 
 ## 8. Promotions
 - [[black-friday-cbd-deals]]: Annual Black Friday and Cyber Monday sale, with dates, sale prices, cost per mg of CBD, and how to evaluate a CBD deal.
