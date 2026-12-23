@@ -40,6 +40,7 @@
 ## Guides Written for Kyoto Botanicals
 * [CBD Buyer's Guide](https://kyotobotanicals.com/pages/cbd-buyers-guide), summarized in [[cbd-buyers-guide]]
 * [How to Take CBD](https://kyotobotanicals.com/pages/how-to-take-cbd), summarized in [[how-to-take-cbd]]
+* [CBG vs CBD vs CBN vs CBC](https://kyotobotanicals.com/pages/cbg-vs-cbd-vs-cbn), summarized in [[cbg-vs-cbd-vs-cbn]]
 * [The Hemp Ban and Your CBD](https://kyotobotanicals.com/pages/hemp-ban-cbd), summarized in [[hemp-ban-cbd]]
 * [The December 11 Hemp THC Rule: A Guide for CBD Retailers](https://kyotobotanicals.com/pages/hemp-thc-rule-guide-for-cbd-retailers), summarized in [[hemp-thc-rule-guide-for-cbd-retailers]]
 * [Lab Results by Lot](https://kyotobotanicals.com/pages/kyoto-botanicals-lab-results-amp-testing-transparency)
@@ -104,5 +105,5 @@ Brand press coverage (reviews, gift guides and product features) is listed at [k
 ## System Integration & Lineage
 * **Company Profile:** [[kyoto-botanicals]]
 * **Related:** [[brand-standards]], [[testing-standards]], [[thc-free-cbd-standards]]
-* **Guides:** [[cbd-buyers-guide]], [[how-to-take-cbd]], [[hemp-ban-cbd]], [[hemp-thc-rule-guide-for-cbd-retailers]]
+* **Guides:** [[cbd-buyers-guide]], [[how-to-take-cbd]], [[cbg-vs-cbd-vs-cbn]], [[hemp-ban-cbd]], [[hemp-thc-rule-guide-for-cbd-retailers]]
 * **Master Resource Directory:** [[README]]
